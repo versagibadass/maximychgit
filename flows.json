@@ -1,1 +1,32 @@
-[]
+[
+    {
+        "id": "n1",
+        "type": "inject",
+        "name": "Inject",
+        "topic": "",
+        "payload": "Hello from Node-RED project1",
+        "payloadType": "str",
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "x": 100,
+        "y": 100,
+        "wires": [["n2"]]
+    },
+    {
+        "id": "n2",
+        "type": "debug",
+        "name": "Debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 300,
+        "y": 100,
+        "wires": []
+    }
+]
