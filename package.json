@@ -1,12 +1,6 @@
 {
-    "name": "project1",
-    "description": "A Node-RED Project",
-    "version": "0.0.1",
-    "dependencies": {},
-    "node-red": {
-        "settings": {
-            "flowFile": "flows.json",
-            "credentialsFile": "flows_cred.json"
-        }
-    }
+  "name": "project1",
+  "version": "0.0.1",
+  "description": "Node-RED project",
+  "dependencies": {}
 }

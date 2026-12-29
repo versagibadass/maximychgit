@@ -1,0 +1,33 @@
+[
+  {
+    "id": "node1",
+    "type": "inject",
+    "name": "Inject",
+    "topic": "",
+    "payload": "",
+    "payloadType": "date",
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "x": 100,
+    "y": 100,
+    "wires": [["node2"]]
+  },
+  {
+    "id": "node2",
+    "type": "debug",
+    "name": "Debug",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "false",
+    "targetType": "full",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 300,
+    "y": 100,
+    "wires": []
+  }
+]
